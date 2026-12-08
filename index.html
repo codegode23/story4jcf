@@ -5,1226 +5,1030 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>JCF | Jireh Charity Foundation</title>
-    <meta name="description" content="Jireh Charity Foundation is an NGO consisting of well intended individuals, who's main
-    aim is to provide aid to less privileged individuals mainly orphaned children and
-    widows by providing them with basic needs such as food, clothing, educational 
-   materials, vocational skills amongst others.">
-
-   <link rel="shortcut icon" href="./img/favicon.JPG" type="image/x-icon">
-
+    <meta name="description" content="Jireh Charity Foundation is an NGO providing aid, education, and support to orphaned children and widows.">
+    <meta property="og:title" content="JCF | Jireh Charity Foundation">
+    <meta property="og:description" content="Jireh Charity Foundation is an NGO providing aid, education, and support to orphaned children and widows.">
+    <meta property="og:type" content="website">
+    <link rel="shortcut icon" href="./img/favicon.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Montserrat:wght@300;400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
     <link rel="stylesheet" href="style.css">
-     <link rel="stylesheet" href="css/lightbox.css">
-     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
-     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-     <link href="https://cdn.jsdelivr.net/npm/remixicon@3.2.0/fonts/remixicon.css" rel="stylesheet">
-     <script src="https://cdn.jsdelivr.net/gh/cferdinandi/smooth-scroll/dist/smooth-scroll.polyfills.min.js"></script>
-     
+    <link rel="stylesheet" href="css/lightbox.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css" media="print" onload="this.media='all'">
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Montserrat:wght@300;400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+      <link rel="stylesheet" href="css/lightbox.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
+    </noscript>
 </head>
 <body>
 
-    <!-----Home Section Starts------->
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="#home" class="brand-mark">Jireh Charity Foundation</a>
 
-    <div class="home" id="home">
+            <nav class="desktop-nav" aria-label="Primary navigation">
+                <a href="#about">About</a>
+                <a href="#team">Team</a>
+                <a href="#story">Story</a>
+                <a href="#mega-place">Events</a>
+                <a href="#contact">Contact</a>
+            </nav>
 
-        <header class="header" id="header">
-            <img src="./img/favicon1.png" alt="">
-            <div id="menu" class='bx bx-menu-alt-right'></div>
-        </header>
-
-        <div class="overlay"></div>
-
-        <video src="./img/back.mp4" autoPlay loop muted></video>
-
-        <div class="hm-contents">
-            
-                <h1>JCF WELCOMES YOUu</h1>
-                <!-- <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
-                    Ea expedita consequatur hic excepturi vitae incidunt ullam 
-                    voluptates in nobis, similique ab error! Repellendus reprehenderit 
-                    dolorum deserunt amet temporibus cum vero.</p> -->
-
-                <a href="#mega-place" class="events">Events</a>
-        </div>
-
-    </div>
-    
-    <!-----Home Section Ends------->
-   
-    <!-----Projects Section Starts------>
-
-   <!-- <section id="projects" class="projects">
-
-        <div class="pro-title">
-            <h1>Upcoming Event</h1>
-        </div>
-
-        <div class="prj-container">
-            <img src="./img/2023Rekin/hope1.jpg" alt="">
-
-            <div class="prj-right">
-
-                <div class="prj-title">
-                    <h1><span><i class="fas fa-hands-holding"></i></span> REKINDLING HOPE </h1>
-                </div>
-
-                <div class="prj-info">
-                    <h3>REKINDLING HOPE: This December, We are giving back to the society as usual. Be part of this Blessing.
-                    </h3>
-                    <p><span><i class='bx bx-map'></i></span>DODOWA</p>
-                    <p><span><i class='bx bxs-calendar'></i></span>30th DECEMBER 2023</p>
-                    <p><span><i class='bx bx-time'></i></span>7AM</p>
-                </div>
-
+            <div class="header-actions">
+                <a href="#contact" class="header-cta">Donate</a>
+                <button type="button" id="menu" class="menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <i class='bx bx-menu-alt-right' aria-hidden="true"></i>
+                </button>
             </div>
-
         </div>
+    </header>
 
-    </section>  -->
-
-    
-
-    <!-----Projects Section Ends------>
-
-    <!----Nav Starts------>
-
-        
-    <nav class="nav">
+    <nav class="nav" aria-label="Mobile navigation">
         <ul class="navi">
-           <a href="#home" class="nav-close" ><li>Home</li></a>
-             <a href="#about" class="nav-close1"><li>About</li></a>
-             <a href="#mega-place" class="nav-close2"><li>Events</li></a>
-             <a href="#contact" class="nav-close3"><li>Contact</li></a>
+            <li><a href="#home" class="nav-close">Home</a></li>
+            <li><a href="#about" class="nav-close1">About</a></li>
+            <li><a href="#team" class="nav-close">Team</a></li>
+            <li><a href="#story" class="nav-close">Story</a></li>
+            <li><a href="#mega-place" class="nav-close2">Events</a></li>
+            <li><a href="#contact" class="nav-close3">Contact</a></li>
         </ul>
 
-        <!-- <h1 class="nav-close" style="cursor: pointer;">Close</h1> -->
-
         <div class="nav-socs">
-            <a href="https://web.facebook.com/profile.php?id=100069361990536"><i class='bx bxl-facebook-circle' ></i></a>
-            <a href="https://www.instagram.com/jc_foundation_/"><i class='bx bxl-instagram'></i></a>
-            <a href="https://twitter.com/jc_foundation_"><i class='bx bxl-twitter' ></i></a>
+            <a href="https://web.facebook.com/profile.php?id=100069361990536" aria-label="Facebook"><i class='bx bxl-facebook-circle'></i></a>
+            <a href="https://www.instagram.com/jc_foundation_/" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+            <a href="https://twitter.com/jc_foundation_" aria-label="Twitter"><i class='bx bxl-twitter'></i></a>
         </div>
     </nav>
 
-    <!----Nav Ends------>
+    <section class="home" id="home">
+        <video src="./img/back.mp4" poster="./img/back-poster.webp" preload="metadata" autoplay loop muted playsinline></video>
+        <div class="overlay" aria-hidden="true"></div>
 
-    
+        <div class="hm-container">
+            <div class="hm-contents">
+                <p class="hm-kicker">Ghana <span aria-hidden="true">&middot;</span> Registered Non-Profit <span aria-hidden="true">&middot;</span> Est. 2018</p>
+                <h1>Restoring Hope &amp; Dignity for Children and Widows</h1>
+                <p class="hm-subtitle">Jireh Charity Foundation mobilizes communities to provide food, clothing, healthcare screenings, and educational support to children's homes across Ghana.</p>
 
-            <!---------About Section Starts------------>
-    
-            <section class="about" id="about">
-
-                <div class="content" data-aos="fade-right">
-        
-                    <h3>JCF</h3>
-                    <br>
-                    <p> Jireh Charity Foundation is an NGO consisting of well intended individuals who's main
-                        aim is to provide aids to less privileged individuals mainly orphaned children and
-                        widows by providing them with basic needs such as food, clothing, educational 
-                       materials, vocational skills amongst others. This is to help alleviate their burdens,
-                        make their lives better and help equip them with necessary life skills.
-                        We are a registered NGO with the Registrar General
-        
-                    We aid in bettering the lives of the less privileged and orphaned. We do this by
-                        providing basic needs, materials to help enrich their and smiles on their faces
-                        through love and unity. Our Organization primarily focuses on children between
-                        the ages of zero to eighteen years. <br>
-                       <br>
-                       JCF is committed to bringing people together to help mobilize funds and resources
-                        to be donated to various children charity homes. These include educational items
-                        such as books, pens, pencils, school bags, shoes and school clothes. We also provide
-                        hygiene products such as toiletries, sanitary pads amongst others. We regularly
-                        organize health screening for for children at the Homes. </p>
-                       
-            
-                </div>
-            
-                <div class="extra">
-            
-                    <div class="vision reveal">
-    
-                        <img src="./img/g3.jpg" alt="">
-    
-                        <div class="vis-left">
-                            <h3>Vision </h3>
-                            <p>Jireh Charity Foundation aids and equips various children's homes with resources
-                                needed to operate and better the lives of young ones in their care. We help with
-                            the education and upkeep of kids in rural areas also.</p>
-                        </div>
-                        
-                        
-                    </div>
-        
-                    <div class="mission reveal">
-    
-                        <!-- <img src="./img/lara2.jpg" alt=""> -->
-    
-    
-                        <div class="mis-right">
-    
-                            <h3>Mission </h3>
-            
-                            <p>Our vision is to create a sustainable long term community of individuals who will
-                                be committed  to the mission of monthly donation and provision of support to
-                            various children's homes all year long. Our long term goal is the creation of an
-                            all inclusive children's home, run by us, to help all needy children we come across
-                                have access to quality life and education for the betterment of themselves and
-                                the society they will find themselves.</p>
-                        </div>
-    
-                           <img src="./img/lara2.jpg" alt="">
-                        
-                    </div>
-    
-             </div>
-             
-            </section>
-        
-        
-            <!---------About Section Ends------------>
-        
-        
-            <!--------Team Section starts------->
-        
-            <div class="team">
-                <div class="team-title">
-                    <h2>The Team</h2>
-                    <p>Jireh Charity Foundation is an NGO consisting of <br> well intended individuals.</p>
-                </div>
-
-                <div class="team-container reveal">
-
-                    <a href="./img/Team2.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/Team2.jpg">
-                    </a>
-
-                    <a href="./img/2019-2.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2019-2.jpg">
-                    </a>
-
-
-                    <a href="./img/2020-13.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2020-13.jpg">
-                    </a>
-
-                    <a href="./img/2020-15.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2020-15.jpg">
-                    </a>
-                    <a href="./img/2021-2.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2021-2.jpg">
-                    </a>
-                    <a href="./img/2022-11.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2022-11.jpg">
-                    </a>
-                    <a href="./img/g7.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/g7.jpg">
-                    </a>
-                    
+                <div class="hm-actions">
+                    <a href="#mega-place" class="events">Explore Our Outreach</a>
+                    <a href="#about" class="hm-secondary-link">Read Our Mission <i class='bx bx-chevron-right' aria-hidden="true"></i></a>
                 </div>
             </div>
-            <!--------Team Section ends------->
-        
-        
 
-    <!----Donate cards starts-->
-
-    <div class="donate">
-
-        <div class="donate-container">
-
-            <div class="donate-box">
-    
-                <i class='bx bx-book'></i>
-    
-                <div class="don-btm">
-                    <p>Donate for</p>
-                    <h3>Child <br> Education</h3>
+            <div class="hm-pillars" aria-label="Core focus areas">
+                <div class="hm-pillar">
+                    <span class="hm-pillar-num">01</span>
+                    <span class="hm-pillar-text">Nutrition, Clothing &amp; Daily Care</span>
                 </div>
-    
-            </div>
-    
-            <div class="donate-box">
-    
-                <i class='bx bx-droplet' ></i>
-    
-                <div class="don-btm">
-                    <p>Donate for</p>
-                    <h3>Clean Drinking <br> Water</h3>
+                <div class="hm-pillar">
+                    <span class="hm-pillar-num">02</span>
+                    <span class="hm-pillar-text">School Supplies &amp; Vocational Skills</span>
                 </div>
-    
-            </div>
-    
-            <div class="donate-box">
-    
-                <i class='bx bx-bowl-rice'></i>
-    
-                <div class="don-btm">
-                    <p>Donate for</p>
-                    <h3>Good <br> Food</h3>
+                <div class="hm-pillar">
+                    <span class="hm-pillar-num">03</span>
+                    <span class="hm-pillar-text">Community Health Screenings</span>
                 </div>
-    
             </div>
-    
-         
         </div>
+    </section>
 
-        <a href="#contact" class="donate-btn">Donate</a>
     
-    </div>
 
-  
-    <!----Donate cards ends-->
+    <section class="about" id="about">
+        <div class="section-container">
+            <div class="about-intro">
+                <div class="about-lead">
+                    <p class="section-kicker">01 <span aria-hidden="true">&middot;</span> About the Foundation</p>
+                    <h2>Mobilizing communities for orphaned children and widows across Ghana.</h2>
+                    <div class="about-meta">
+                        <span>Registered NGO</span>
+                        <span aria-hidden="true">&middot;</span>
+                        <span>Registrar General's Department</span>
+                        <span aria-hidden="true">&middot;</span>
+                        <span>Focus: Ages 0&ndash;18</span>
+                    </div>
+                </div>
 
+                <div class="about-prose">
+                    <p class="about-dropcap">Jireh Charity Foundation is a registered non-governmental organization dedicated to supporting less privileged individuals—primarily orphaned children aged zero to eighteen and widows—with essential resources including food, clothing, educational materials, and vocational skills training.</p>
+                    <p>Through love and collective action, JCF brings people together to mobilize funds and supplies for children's charity homes. Donations include books, pens, school bags, shoes, uniforms, hygiene essentials, and sanitary pads, alongside regular medical health screenings organized directly at the homes.</p>
+                </div>
+            </div>
 
-    <!-----Our Story------>
+            <div class="extra">
+                <article class="vision reveal">
+                    <div class="vm-media">
+                        <img src="./img/g3.webp" alt="Children smiling during a Jireh Charity Foundation outreach visit" loading="lazy" decoding="async">
+                    </div>
+                    <div class="vis-left">
+                        <p class="vm-kicker">Our Vision</p>
+                        <h3>Equipping children's homes and rural youth with everyday essentials.</h3>
+                        <p>Jireh Charity Foundation aids and equips children's homes with the resources needed to operate and nurture the young lives in their care, while extending educational support and upkeep to children in rural communities.</p>
+                    </div>
+                </article>
+
+                <article class="mission reveal">
+                    <div class="mis-right">
+                        <p class="vm-kicker">Our Mission</p>
+                        <h3>Sustaining a year-round community of committed stewards.</h3>
+                        <p>We aim to build a long-term community of monthly donors providing consistent support to children's homes throughout the year. Our enduring goal is to establish an all-inclusive children's home run by JCF—ensuring every child we reach has access to quality care, education, and a hopeful future.</p>
+                    </div>
+                    <div class="vm-media">
+                        <img src="./img/lara2.webp" alt="JCF volunteers engaging with children during outreach" loading="lazy" decoding="async">
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+        
+        
+    <section class="team" id="team">
+        <div class="section-container">
+            <div class="team-header">
+                <div class="team-title">
+                    <p class="section-kicker">02 <span aria-hidden="true">&middot;</span> Our Volunteers</p>
+                    <h2>The People Behind JCF</h2>
+                </div>
+                <p class="team-subtitle">Jireh Charity Foundation is powered by well-intended volunteers and community members. Select any photograph to view full size.</p>
+            </div>
+
+            <div class="team-container reveal">
+                <a href="./img/Team2.webp" data-lightbox="models" class="image team-lead-photo">
+                    <img src="./img/Team2.webp" alt="JCF volunteer group gathered for outreach" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2019-2.webp" data-lightbox="models" class="image">
+                    <img src="./img/2019-2.webp" alt="Volunteers preparing donated supplies" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2020-13.webp" data-lightbox="models" class="image">
+                    <img src="./img/2020-13.webp" alt="JCF team members during 2020 donation drive" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2020-15.webp" data-lightbox="models" class="image">
+                    <img src="./img/2020-15.webp" alt="Volunteers unpacking community contributions" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2021-2.webp" data-lightbox="models" class="image">
+                    <img src="./img/2021-2.webp" alt="JCF team portrait at children's home outreach" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2022-11.webp" data-lightbox="models" class="image">
+                    <img src="./img/2022-11.webp" alt="Volunteers smiling with community partners" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/g7.webp" data-lightbox="models" class="image">
+                    <img src="./img/g7.webp" alt="JCF volunteers sharing moments with children" loading="lazy" decoding="async">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="donate" id="donate-causes">
+        <div class="section-container">
+            <div class="donate-header">
+                <div class="donate-heading-group">
+                    <p class="section-kicker donate-kicker">03 <span aria-hidden="true">&middot;</span> Ways to Give</p>
+                    <h2>Pick a Cause, Spark a Smile</h2>
+                    <p class="donate-lead">Every contribution goes straight into essential supplies for children's homes. Tap a card to choose your donation focus.</p>
+                </div>
+                <a href="#contact" class="donate-btn">Full Contact &amp; Details</a>
+            </div>
+
+            <div class="donate-container" role="group" aria-label="Choose a donation cause">
+                <button type="button" class="donate-box cause-education is-selected" data-cause="Child Education" data-ref="JCF - Education" aria-pressed="true">
+                    <div class="cause-top">
+                        <span class="cause-num">01</span>
+                        <div class="cause-illustration" aria-hidden="true">
+                            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="10" y="12" width="32" height="40" rx="4" fill="#FDE68A" stroke="#92400E" stroke-width="2.5"/>
+                                <path d="M18 12V52" stroke="#92400E" stroke-width="2.5"/>
+                                <path d="M24 23H35M24 31H35M24 39H31" stroke="#92400E" stroke-width="2.5" stroke-linecap="round"/>
+                                <path d="M46 16L54 24L39 46L30 48L32 39L46 16Z" fill="#F59E0B" stroke="#92400E" stroke-width="2.5" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="don-btm">
+                        <h3>Child Education</h3>
+                        <p class="donate-desc">Books, stationery, school bags, shoes, and uniforms that keep children learning with pride.</p>
+                    </div>
+                    <span class="cause-impact">Funds classroom &amp; vocational kits</span>
+                </button>
+
+                <button type="button" class="donate-box cause-water" data-cause="Clean Drinking Water" data-ref="JCF - Water" aria-pressed="false">
+                    <div class="cause-top">
+                        <span class="cause-num">02</span>
+                        <div class="cause-illustration" aria-hidden="true">
+                            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M32 10C32 10 16 28.5 16 39C16 47.8 23.2 54 32 54C40.8 54 48 47.8 48 39C48 28.5 32 10 32 10Z" fill="#7DD3FC" stroke="#075985" stroke-width="2.5" stroke-linejoin="round"/>
+                                <path d="M24 38C24 42.4 27.6 46 32 46" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+                                <circle cx="46" cy="18" r="3" fill="#0EA5E9"/>
+                                <circle cx="19" cy="21" r="2" fill="#0EA5E9"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="don-btm">
+                        <h3>Clean Drinking Water</h3>
+                        <p class="donate-desc">Safe drinking water, toiletries, and sanitary essentials for children's homes and rural families.</p>
+                    </div>
+                    <span class="cause-impact">Funds clean water &amp; hygiene packs</span>
+                </button>
+
+                <button type="button" class="donate-box cause-food" data-cause="Nourishing Food" data-ref="JCF - Food" aria-pressed="false">
+                    <div class="cause-top">
+                        <span class="cause-num">03</span>
+                        <div class="cause-illustration" aria-hidden="true">
+                            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 31H52C52 43 43.5 51 32 51C20.5 51 12 43 12 31Z" fill="#FDA4AF" stroke="#881337" stroke-width="2.5" stroke-linejoin="round"/>
+                                <path d="M23 51H41" stroke="#881337" stroke-width="2.5" stroke-linecap="round"/>
+                                <path d="M24 23C24 19 27 18 26 14M32 22C32 18 35 17 34 13M40 23C40 19 43 18 42 14" stroke="#E11D48" stroke-width="2.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="don-btm">
+                        <h3>Nourishing Food</h3>
+                        <p class="donate-desc">Staple groceries, fresh produce, and festive outreach meals that keep kitchens stocked.</p>
+                    </div>
+                    <span class="cause-impact">Funds pantry staples &amp; hot meals</span>
+                </button>
+            </div>
+
+            <div class="donate-pledge-bar">
+                <div class="pledge-details">
+                    <div class="pledge-item">
+                        <span class="pledge-meta">Selected Focus</span>
+                        <strong id="pledge-cause-name">Child Education</strong>
+                    </div>
+                    <div class="pledge-divider" aria-hidden="true"></div>
+                    <div class="pledge-item">
+                        <span class="pledge-meta">MoMo Number</span>
+                        <strong class="tabular-nums">0530442951</strong>
+                    </div>
+                    <div class="pledge-divider" aria-hidden="true"></div>
+                    <div class="pledge-item">
+                        <span class="pledge-meta">Recipient</span>
+                        <strong>JCFoundation LBG</strong>
+                    </div>
+                    <div class="pledge-divider" aria-hidden="true"></div>
+                    <div class="pledge-item">
+                        <span class="pledge-meta">Reference</span>
+                        <strong id="pledge-ref-code">JCF - Education</strong>
+                    </div>
+                </div>
+                <button type="button" class="copy-momo-btn" id="copy-momo-btn">Copy MoMo Number</button>
+            </div>
+        </div>
+    </section>
 
     <section id="story" class="story reveal">
-        
-        <div class="story-content">
-           
-            <div class="right-story">
-               
-                    <h1>Our story</h1>
-
-                    <p>JCF started as a student to student organization with the intent of giving back
-                        to society's less privileged. A group of friend's had a heart to heart conversation about
-                        the woes of children in the HOMES and too it upon themselves to find ways to collate essential
-                        items, sort them and donate to Children's Homes. In an effort to mobilize more funds and items,
-                        we used friend-to-friend intersections to create awareness and social media platforms to show transparency
-                        and updates/progress of our organaizational affairs. We mean well.
-                        </p>
-             
-            </div>
-
-
-                <img src="./img/Team1.jpg" alt="">
-                
-         
-        </div>
-
-
-    </section>
-
-    <section id="mega-place" class="mega-place">
-
-        <div class="pl-title">
-            <h1>Charity Events</h1>
-        </div>
-
-    <section class="places active" id="places">
-
-            <img src="./img/2019H.jpg" alt="" class="plimage">
-
-        <div class="right-place">
-
-            <div class="rp-inner">
-                <h1 class="location"><i class='bx bx-map'></i> Suhum, Koforidua</h1>
-
-                <p class="loc-info">Our first ever event dubbed "DROP YOUR BIT". On March 6th 2019, we embarked
-                    on our first ever donation event at Jehovah Rapha Children's home, Suhum, Koforidua.
-                    This marked the launch of our organization as well as our mandate of providing aid to the less
-                    privilaged. We basically went frm hostel room to hostel room, to talk to our fellow students to donate an
-                    item each from their personal itinerary. Hence the name "DROP YOUR BIT"
-                </p>
-                <br>
-                <h1 class="location"><i class='bx bx-map'></i> Huhunya</h1>
-
-                <p class="loc-info">After a successful intoductory event in March 2019, we enthusiasically 
-                    embarked on another charity outreach program in May of the same year at Hour Of Grace Children's Home, Huhunya.
-                    we received sponsorship from various individuals including 200pieces of chickens from WonderWings Ghana. 
-                    The kids loved the meals. We donated some educational items, school bags, books, shoes etc. We also donated
-                    some food items and hygiene products.
-                </p>
-                <br>
-                <h1 class="location"> <i class='bx bx-map'></i>Suhum, Koforidua</h1>
-
-                <p class="loc-info">Later that year (28th December 2019), we embarked on our first ever Christmas edition 
-                    dubbed "CHRISTMAS WITH ORPHANS 2019". It was a Christmas themed party for the children at Jehovah Rapha
-                    Children's Home Suhum. We spent our day with the kids, making merry, eating together, having fun and educating them.
-                    We had so much fun. It was an amazing and worthwile experience. Our donors really came through for us.
-                </p>
-            </div>
-           
-                <h3 class="gallery" id="gallery1"><i class='bx bx-images'></i> Gallery</h3>
-        </div>
-
-
-    </section>
-
-    <section class="places" id="places">
-
-            <img src="./img/2020-11.jpg" alt="" class="plimage">
-        
-        <div class="right-place">
-
-            <div class="rp-inner">
-
-                <h1 class="location"><i class='bx bx-map'></i> Akuapem Tutu </h1>
-
-                <p class="loc-info">2020 was a bit tricky. We had Charity programs lined up all year then Covid hit.
-                    We had to wait for an “all clear” from our government before we could have any large gatherings 
-                    of any sort which really hindered our programs. But nonetheless, on the 27th December of 2020, 
-                    we held another Christmas edition “OUT OF LOVE, WE GIVE”.
-                    We visited Trinity Home at Akuapem Tutu in the Eastern Region of Ghana.<br>JCF together with some of 
-                    our sponsors like JB Visuals, Klergi Studios, COD properties amongst others embarked on this journey
-                     to put smiles on kids in that orphanage home. 
-                     <br>
-                     We contracted Stand Out Care Medical Team to come along with us to do free medical screening for 
-                     the children. We also donated drugs to the on-site orphanage nurse to administer to the children 
-                     after they’ve been confirmed ill and properly diagnosed by a medical officer.
-                     <br>
-                     We donated items such as bags of rice, gari, soft drinks, books, pens, pencils, sanitary pads, toilet rolls,
-                      soaps and so many essential items. 
-                    Again, we played games, ate, made memories that will never fade with the wonderful children of Trinity home.
-                     We also met other wonderful individuals and HopeKare Foundation who also came to the orphanage home with the
-                      same mission as us. Together, we made the day special for the young ones.
-                      <br>
-                      We are blessed to carry this mandate we’ve been given. JCF truly CARES!
-
-                </p>
-
-            </div>
-                <h3 class="gallery" id="gallery2"><i class='bx bx-images'></i> Gallery</h3>
-        </div>
-
-    </section>
-
-    <section class="places" id="places">
-
-            <img src="./img/2021-16.jpg" alt="" class="plimage">
-            
-        <div class="right-place">
-
-            <div class="rp-inner">
-
-                <h1 class="location"><i class='bx bx-map'></i> Begoro</h1>
-
-                <p class="loc-info">In December of 2021. JCF vidited National Builder's Home in Begoro, Eastern Ghana for another
-                    Christmas charity event. The very first edition of "SPREAD THE LOVE". As always, we threw a party for the children, made merry.
-                    We held free health screening services and medcal services for the chldren and thier caretakers.
-                </p>
-            </div>
-                <h3 class="gallery" id="gallery3"><i class='bx bx-images'></i> Gallery</h3>
-
-        </div>
-
-    </section>
-
-
-    <section class="places" id="places">
-
-            <img src="./img/vol.jpg" alt="" class="plimage">
-            
-        <div class="right-place">
-
-            <div class="rp-inner">
-
-                <h1 class="location"><i class='bx bx-map'></i> Nuaso</h1>
-
-                <p class="loc-info">2022, a blessed year. We started the year by hosting LoveConnect. A subsidiary of JCF. 
-                    LoveConnect was a platform for well meaning individuals who wanted to visit/donate to orphanage homes 
-                    as part of their birthday celebrations or on any occasion get the chance to do so. We went along with 
-                    them together with their items and ours and donated/volunteered in their names. It was a way to raise 
-                    more awareness about the plights of children in these various Homes. It was a very successful initiative. 
-                    All year round, we had many people signing up to donate and volunteer at various Orphanage and Children’s Homes.
-                </p>
-                <br>
-
-                <p>
-                    In December of 2022, JCF held the second edition of Spread the Love Christmas charity event dubbed “SPREAD THE LOVE 2.0”. 
-                    JCF visited Nector Orphanage Home, Nuaso, Eastern Region together with Hopekare Foundation. It was a collaborative effort 
-                    to join hands with one goal. Give back to society’s underprivileged. We held held talks, medical screening, donation of drugs 
-                    and first aid kits.
-                    We interactive with the lovely kids from the home while sharing wonderful meals together.
-                    We donate essential items such as good stuff, stationery, water and hygiene and sanitation products. We danced and had fun together. 
-                    It was a highly successful event. Indeed, we are truly blessed to be given the opportunity to serve others. JCF CARES!!!
-
-                </p>
-
-            </div>
-                <h3 class="gallery" id="gallery4"><i class='bx bx-images'></i> Gallery</h3>
-
-        </div>
-
-    </section>
-
-    <section class="places" id="places">
-
-            <img src="./img/2023Apo/apo-main.JPG" alt="" class="plimage">
-            
-        <div class="right-place">
-
-            <div class="rp-inner">
-
-                <h1 class="location"><i class='bx bx-map'></i> AKWAMU ABOASA</h1>
-
-                <p class="loc-info">
-                    A glorious morning in the rural countryside the Eastern Region. Specifically Akwamu Aboasa.
-                    We touched down in the early minutes of 9am. We were warmly welcome by the chief of the town and his elders.
-                    They asked us asked our mission and we humbly obliged.
-                    We did our setup and commenced our health screening just before 10am. We commenced with a health talk concerning
-                    “THE ARISING MATTERS OF MENTAL HEALTH ISSUES” 
-                    We first commenced our screening with the aged and disabled and then children. We screened them for
-                    various diseases including malaria, tuberculosis and HIV. 
-                    Routine checks such and BP and glucose level checks were also done. 
-                    Consultancy by our Medical Officers then followed. 
-                    Our on-site pharmacist issued medications to person who required them. 
-                    JCF together with the inhabitants of the town partook in a deworming exercise.
-                    We had a setup for our student packages. This was where children of school going ages received various
-                    stationery including pens, pencils, rulers and exercise books etc.
-                    Older citizens and teens received the student packages plus personal hygiene souvenirs such as sanitary pads, toothbrushes,
-                    toothpastes and grooming products.
-                    NHIS renewal was done for all persons with expired coverage. This was to encourage them seek medical assistance when needed
-                    at a subsidized cost. It was a worthwhile initiative.
-                    We had barbers on site to trim and groom interested citizens of Akwamu Aboasa traditional area so they can look their best!
-                    Of course, there was refreshment for citizen who partook in the our Drive. We made sure they were properly hydrated and well fed. 
-                    Our volunteers did an amazing job.
-                    All in all, we are grateful to God for his mercies and grace.
-                    Our volunteers did a terrific job. We couldn’t have done it without them.
-                    A special thanks to the leaders and community of Akwamu Aboasa.
-                    JCF, we care. And because we care, We Serve.
-
-                </p>
-                <br>
-                <h1 class="location"><i class='bx bx-map'></i> Accra</h1>
-
-                <p class="loc-info">We went into the streets of Accra providing hot meals,
-                    water, hygiene and sanitation supplies.  We dubbed the program 
-                    “THE STREET FEED DRIVE”. JCFoundation Cares, and because we care we serve.
-
-                </p>
-
-                <br>
-                <h1 class="location"><i class='bx bx-map'></i> Dodowa</h1>
-
-                <p class="loc-info">December 30th 2023, JCF visited THE POTTERS VILLAGE , Dodowa. 
-                    for our annual Christmas charity event in collaboration with Hopekare&Friends foundation. 
-                    We dubbed the project “Rekindling Hope”. 
-                    We donated essential items and stationery to the children. We also had a buffet spread and ate while making merry 
-                    and having fun with the wonderful children. 
-                    Indeed, it was a wonderful experience. 
-                    God bless every volunteer and donor that made this project possible. 
-                    JCFOUNDATION Cares.
-
-
-                </p>
-
-                <br>
-                <h1 class="location locng"><i class='bx bx-map'></i> Lagos Nigeria</h1>
-
-                <p class="loc-info">In December 2023, an international volunteer from Nigeria accepted
-                     to be the representative of JCF Nigeria to kickstart our international chapter. 
-                     Together with her team and with the support of JCF Ghanaian team, they also embarked on a charity 
-                     mission dubbed ‘Rekindling Hope’ to donate relief items to Streams of Mercy and Love for Humanity Center, Lagos. 
-                     JCFOUNDATION strives to help the underprivileged anywhere and everywhere we can. Proud to say, 
-                     it was a successful initiative. We look forward to having a global community that will help a 
-                     larger number of communities in various parts of the globe.
-
-
-
-                </p>
-
-            </div>
-                <h3 class="gallery" id="gallery5"><i class='bx bx-images'></i> Gallery</h3>
-
-        </div>
-
-    </section>
-
-
-
-    <section class="places" id="places">
-
-        <img src="./img/2024ofakor/of10.jpg" alt="" class="plimage">
-        
-    <div class="right-place">
-
-        <div class="rp-inner">
-
-            <h1 class="location"><i class='bx bx-map'></i> OFAKOR</h1>
-
-            <p class="loc-info">
-               
-                HAPPY TOGETHER, Ofakor. 28th December 2024.
-                <br> 
-                JCFOUNDATION visited Royal Seed Home in the outskirts of Kasoa Ghana to spend Christmas with the amazing children. We played games, danced, shared meals and donated food, stationery and hygiene supplies to the underprivileged children. 
-                It was a fun experience. We are grateful to our donors, volunteers and entire community of Royal Seed Orphanage Home, Ofakor. 
-                JCFOUNDATION CARES.
-
-                <br>
-                <br>
-                Our Nigerian Chapter also embarked on a similar project. They donated relief items to some patients in 
-                children’s hospital in Lagos. They shared some items with the staff on duty as well as a token of 
-                appreciation for the relentless effort they put into helping ill patients.
-
-
-            </p>
-            <!-- <br> -->
-            <!-- <h1 class="location"><i class='bx bx-map'></i> Accra</h1>
-
-            <p class="loc-info">We went into the streets of Accra providing hot meals,
-                water, hygiene and sanitation supplies.  We dubbed the program 
-                “THE STREET FEED DRIVE”. JCFoundation Cares, and because we care we serve.
-
-            </p> -->
-
-            <!-- <br> -->
-            <!-- <h1 class="location"><i class='bx bx-map'></i> Dodowa</h1>
-
-            <p class="loc-info">December 30th 2023, JCF visited THE POTTERS VILLAGE , Dodowa. 
-                for our annual Christmas charity event in collaboration with Hopekare&Friends foundation. 
-                We dubbed the project “Rekindling Hope”. 
-                We donated essential items and stationery to the children. We also had a buffet spread and ate while making merry 
-                and having fun with the wonderful children. 
-                Indeed, it was a wonderful experience. 
-                God bless every volunteer and donor that made this project possible. 
-                JCFOUNDATION Cares.
-
-
-            </p> -->
-
-            <!-- <br> -->
-            <!-- <h1 class="location locng"><i class='bx bx-map'></i> Lagos Nigeria</h1>
-
-            <p class="loc-info">In December 2023, an international volunteer from Nigeria accepted
-                 to be the representative of JCF Nigeria to kickstart our international chapter. 
-                 Together with her team and with the support of JCF Ghanaian team, they also embarked on a charity 
-                 mission dubbed ‘Rekindling Hope’ to donate relief items to Streams of Mercy and Love for Humanity Center, Lagos. 
-                 JCFOUNDATION strives to help the underprivileged anywhere and everywhere we can. Proud to say, 
-                 it was a successful initiative. We look forward to having a global community that will help a 
-                 larger number of communities in various parts of the globe.
-
-
-
-            </p> -->
-
-        </div>
-            <h3 class="gallery" id="gallery6"><i class='bx bx-images'></i> Gallery</h3>
-
-    </div>
-
-</section>
-
-
-
-    <div class="dates">
-        <div class="date active">2019</div>
-        <div class="date">2020</div>
-        <div class="date">2021</div>
-        <div class="date">2022</div>
-        <div class="date">2023</div>
-        <div class="date">2024</div>
-    </div>
-
-</section>
-
-<!----Picture pop-outs section starts------>
-
-   <div class="pictures1">
-
-            <div class="close1 bx bx-x" id="close"></div>
-            
-            <div class="pics1-gallery">
-                    
-                        
-                    <a href="./img/2019-1.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2019-1.jpg">
-                    </a>
-
-                    <a href="./img/2019-2.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2019-2.jpg">
-                    </a>
-
-                    <a href="./img/2019-33.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2019-33.jpg">
-                    </a>
-                
-                    <a href="./img/2019-4.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2019-4.jpg">
-                    </a>
-
-                    <a href="./img/2019-5.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2019-5.jpg">
-                    </a>
-
-                    <a href="./img/2019-10.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2019-10.jpg">
-                    </a>
-
-
-                    <a href="./img/2019-6.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2019-6.jpg">
-                    </a>
-
-                    <a href="./img/2019dec1.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2019dec1.jpg">
-                    </a>
-
-                    <a href="./img/2019dec2.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2019dec2.jpg">
-                    </a>
-
-                    <a href="./img/2019dec3.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2019dec3.jpg">
-                    </a>
-
-
-                    <a href="./img/2019-8.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2019-8.jpg">
-                    </a>
-
-                    <a href="./img/2019-9.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2019-9.jpg">
-                    </a>
-
-                    
-                    <a href="./img/2019-7.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2019-7.jpg">
-                    </a>
-
-                    <a href="./img/2019may1.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2019may1.jpg">
-                    </a>
-                    <a href="./img/2019may2.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2019may2.jpg">
-                    </a>
-                    <a href="./img/2019may3.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2019may3.jpg">
-                    </a>
-
-
-            </div>
-            
-
-        </div>
-   
-
-    <div class="pictures2">
-
-            <div class="close2 bx bx-x" id="close"></div>
-
-
-            <div class="pics2-gallery">
-
-                <a href="./img/2020-1.jpg" data-lightbox="models" class="image" >
-                    <img src="./img/2020-1.jpg">
-                </a>
-               
-                <a href="./img/2020-4.jpg" data-lightbox="models" class="image" >
-                    <img src="./img/2020-4.jpg">
-                </a>
-                <a href="./img/2020-5.jpg" data-lightbox="models" class="image">
-                    <img src="./img/2020-5.jpg">
-                </a>
-                <a href="./img/2020-6.jpg" data-lightbox="models" class="image">
-                    <img src="./img/2020-6.jpg">
-                </a>
-                <a href="./img/2020-7.jpg" data-lightbox="models" class="image">
-                    <img src="./img/2020-7.jpg">
-                </a>
-                <a href="./img/2020-8.jpg" data-lightbox="models" class="image">
-                    <img src="./img/2020-8.jpg">
-                </a>
-                <a href="./img/2020-9.jpg" data-lightbox="models" class="image" >
-                    <img src="./img/2020-9.jpg">
-                </a>
-                <a href="./img/2020-10.jpg" data-lightbox="models" class="image">
-                    <img src="./img/2020-10.jpg">
-                </a>
-                <a href="./img/2020-11.jpg" data-lightbox="models" class="image">
-                    <img src="./img/2020-11.jpg">
-                </a>
-                <a href="./img/2020-12.jpg" data-lightbox="models" class="image">
-                    <img src="./img/2020-12.jpg">
-                </a>
-                <a href="./img/2020-13.jpg" data-lightbox="models" class="image">
-                    <img src="./img/2020-13.jpg">
-                </a>
-                <a href="./img/2020-14.jpg" data-lightbox="models" class="image">
-                    <img src="./img/2020-14.jpg">
-                </a>
-                <a href="./img/2020-15.jpg" data-lightbox="models" class="image" >
-                    <img src="./img/2020-15.jpg">
-                </a>
-                <a href="./img/2020-16.jpg" data-lightbox="models" class="image">
-                    <img src="./img/2020-16.jpg">
-                </a>
-                <a href="./img/2020-17.jpg" data-lightbox="models" class="image">
-                    <img src="./img/2020-17.jpg">
-                </a>
-                <a href="./img/g3.jpg" data-lightbox="models" class="image">
-                    <img src="./img/g3.jpg">
-                </a>
-                <a href="./img/g4.jpg" data-lightbox="models" class="image">
-                    <img src="./img/g4.jpg">
-                </a>
-                <a href="./img/2020-18.jpg" data-lightbox="models" class="image" >
-                    <img src="./img/2020-18.jpg">
-                </a>
-                <a href="./img/2020-20.jpg" data-lightbox="models" class="image">
-                    <img src="./img/2020-20.jpg">
-                </a>
-                <a href="./img/2020-21.jpg" data-lightbox="models" class="image">
-                    <img src="./img/2020-21.jpg">
-                </a>
-                <a href="./img/2020-2.jpg" data-lightbox="models" class="image">
-                    <img src="./img/2020-2.jpg">
-                </a>
-                <a href="./img/2020-3.jpg" data-lightbox="models" class="image">
-                    <img src="./img/2020-3.jpg">
-                </a>
-            </div>
-
-    </div>
-   
-
-   <div class="pictures3">
-
-            <div class="close3 bx bx-x" id="close"></div>
-
-                <div class="pics3-gallery">
-
-                    <a href="./img/2021-1.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2021-1.jpg">
-                    </a>
-                    <a href="./img/2021-2.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2021-2.jpg">
-                    </a>
-                    <a href="./img/2021-3.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2021-3.jpg">
-                    </a>
-                    <a href="./img/2021-4.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2021-4.jpg">
-                    </a>
-                    <a href="./img/2021-5.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2021-5.jpg">
-                    </a>
-                    <a href="./img/2021-6.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2021-6.jpg">
-                    </a>
-
-                    <a href="./img/2021-7.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2021-7.jpg">
-                    </a>
-                    <a href="./img/2021-8.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2021-8.jpg">
-                    </a>
-                    <a href="./img/2021-9.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2021-9.jpg">
-                    </a>
-                    <a href="./img/2021-10.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2021-10.jpg">
-                    </a>
-                    <a href="./img/2021-11.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2021-11.jpg">
-                    </a>
-                    <a href="./img/2021-12.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2021-12.jpg">
-                    </a>
-                    <a href="./img/2021-13.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2021-13.jpg">
-                    </a>
-                    <a href="./img/2021-14.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2021-14.jpg">
-                    </a>
-                    <a href="./img/2021-15.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2021-15.jpg">
-                    </a>
-                    <a href="./img/2021-16.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2021-16.jpg">
-                    </a>
-                    <a href="./img/2021-17.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2021-17.jpg">
-                    </a>
-                    <a href="./img/2021-18.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2021-18.jpg">
-                    </a>
-                    <a href="./img/2021-19.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2021-19.jpg">
-                    </a>
-                    <a href="./img/2021-20.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2021-20.jpg">
-                    </a>
-                    
-
+        <div class="section-container">
+            <div class="story-content">
+                <div class="right-story">
+                    <p class="section-kicker">04 <span aria-hidden="true">&middot;</span> Our Story</p>
+                    <h2>From a Student Conversation to a Nationwide Mandate</h2>
+                    <p>JCF began as a student-to-student initiative driven by a shared desire to give back to society's underserved communities. A small group of friends had a heartfelt conversation about the challenges children face in care homes and took it upon themselves to collect, sort, and deliver essential items.</p>
+                    <p>To mobilize wider support, we leaned on friend-to-friend outreach to raise awareness and used social media to document every donation transparently—sharing updates and progress every step of the way.</p>
                 </div>
 
+                <figure class="story-figure">
+                    <img src="./img/Team1.webp" alt="Early Jireh Charity Foundation volunteers together on outreach" loading="lazy" decoding="async">
+                    <figcaption>Fig. 1 &mdash; JCF volunteers organizing and delivering donated supplies to partner homes.</figcaption>
+                </figure>
+            </div>
         </div>
+    </section>
 
+        <section id="mega-place" class="mega-place">
+        <div class="section-container events-layout">
+            <div class="pl-title">
+                <p class="section-kicker">05 <span aria-hidden="true">&middot;</span> Outreach Archive</p>
+                <h2>Charity Events &amp; Milestones</h2>
+            </div>
 
-   <div class="pictures4">
+            <div class="dates" role="group" aria-label="Select outreach year">
+                <button type="button" class="date active" aria-pressed="true">2019</button>
+                <button type="button" class="date" aria-pressed="false">2020</button>
+                <button type="button" class="date" aria-pressed="false">2021</button>
+                <button type="button" class="date" aria-pressed="false">2022</button>
+                <button type="button" class="date" aria-pressed="false">2023</button>
+                <button type="button" class="date" aria-pressed="false">2024</button>
+            </div>
 
-            <div class="close4 bx bx-x" id="close"></div>
-
-                <div class="pics4-gallery">
-
-                   
-                    
-                    <a href="./img/2022-1.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2022-1.jpg">
-                    </a>
-                    
-                    <a href="./img/2022-2.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2022-2.jpg">
-                    </a>
-                    <a href="./img/2022-3.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2022-3.jpg">
-                    </a>
-                    <a href="./img/2022-4.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2022-4.jpg">
-                    </a>
-                    <a href="./img/2022-5.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2022-5.jpg">
-                    </a>
-                    <a href="./img/2022-6.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2022-6.jpg">
-                    </a>
-
-                    <a href="./img/2022-7.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2022-7.jpg">
-                    </a>
-                    <a href="./img/2022-8.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2022-8.jpg">
-                    </a>
-                    <a href="./img/2022-9.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2022-9.jpg">
-                    </a>
-                    <a href="./img/2022-10.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2022-10.jpg">
-                    </a>
-                    <a href="./img/2022-11.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2022-11.jpg">
-                    </a>
-                    <a href="./img/2022-12.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2022-12.jpg">
-                    </a>
-                    <a href="./img/2022-13.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2022-13.jpg">
-                    </a>
-                    <a href="./img/lara1.jpg" data-lightbox="models" class="image">
-                        <img src="./img/lara1.jpg">
-                    </a>
-                    <a href="./img/lara3.jpg" data-lightbox="models" class="image">
-                        <img src="./img/lara3.jpg">
-                    </a>
-                    <a href="./img/2022-14.jpg" data-lightbox="models" class="image">
-                        <img src="./img/2022-14.jpg">
-                    </a>
-                    <a href="./img/2022-15.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2022-15.jpg">
-                    </a>
-                   
-                    
-
+            <div class="places-wrapper">
+                <div class="places active">
+                <div class="place-media-col">
+                    <div class="place-cover-frame">
+                        <img src="./img/2019H.webp" alt="JCF 2019 outreach visit in Suhum and Huhunya" class="plimage" loading="lazy" decoding="async">
+                    </div>
+                    <div class="place-media-footer">
+                        <span class="place-year-caption">2019 Archive &middot; 3 Outreach Visits</span>
+                        <button type="button" class="gallery" id="gallery1"><i class="bx bx-images" aria-hidden="true"></i> View 2019 Gallery</button>
+                    </div>
                 </div>
 
-        </div>
-   
+                <div class="right-place">
+                    <div class="rp-inner">
+                        <article class="event-entry">
+                            <p class="event-meta"><i class="bx bx-map" aria-hidden="true"></i> Suhum, Koforidua &middot; March 6, 2019</p>
+                            <h3 class="location">&ldquo;Drop Your Bit&rdquo; &mdash; Jehovah Rapha Children&rsquo;s Home</h3>
+                            <p class="loc-info">Our first-ever donation outreach at Jehovah Rapha Children&rsquo;s Home in Suhum, Koforidua marked the official launch of Jireh Charity Foundation. Volunteers went from hostel room to hostel room inviting fellow students to contribute one item each from their personal belongings&mdash;giving birth to the name &ldquo;Drop Your Bit.&rdquo;</p>
+                        </article>
 
-   <div class="pictures5">
+                        <article class="event-entry">
+                            <p class="event-meta"><i class="bx bx-map" aria-hidden="true"></i> Huhunya &middot; May 2019</p>
+                            <h3 class="location">Hour of Grace Children&rsquo;s Home Outreach</h3>
+                            <p class="loc-info">Following our inaugural drive in March, we returned in May to visit Hour of Grace Children&rsquo;s Home in Huhunya. Supported by generous individual sponsors and 200 pieces of chicken from WonderWings Ghana, we shared warm meals alongside school bags, books, shoes, food provisions, and hygiene essentials.</p>
+                        </article>
 
-            <div class="close5 bx bx-x" id="close"></div>
+                        <article class="event-entry">
+                            <p class="event-meta"><i class="bx bx-map" aria-hidden="true"></i> Suhum, Koforidua &middot; December 28, 2019</p>
+                            <h3 class="location">Christmas with Orphans 2019</h3>
+                            <p class="loc-info">Later that year, we hosted our first annual Christmas edition back at Jehovah Rapha Children&rsquo;s Home. Thanks to our donors, we spent the full day celebrating, eating together, playing games, and encouraging the children.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
 
-                <div class="pics5-gallery">
-
-                  
-                    <a href="./img/upce1.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/upce1.jpg">
-                    </a>
-
-                       
-                    <a href="./img/apomuju.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/apomuju.jpg">
-                    </a>
-
-                    <a href="./img/2023Apo/apo1.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2023Apo/apo1.jpg">
-                    </a>
-                    <a href="./img/2023Apo/apo2.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2023Apo/apo2.jpg">
-                    </a>
-                    <a href="./img/2023Apo/apo4.JPG" data-lightbox="models" class="image" >
-                        <img src="./img/2023Apo/apo4.JPG">
-                    </a>
-                    <a href="./img/2023Apo/apo3.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2023Apo/apo3.jpg">
-                    </a>
-                    <a href="./img/2023Apo/apo5.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2023Apo/apo5.jpg">
-                    </a>
-                    <a href="./img/2023Apo/apo6.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2023Apo/apo6.jpg">
-                    </a>
-                    <a href="./img/2023Apo/apo7.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2023Apo/apo7.jpg">
-                    </a>
-                    <a href="./img/2023Apo/apo8.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2023Apo/apo8.jpg">
-                    </a>
-
-<br>
-                    <a href="./img/2023Street/street_drive.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2023Street/street_drive.jpg">
-                    </a>
-
-                    <a href="./img/2023Street/str2.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2023Street/str2.jpg">
-                    </a>
-                     
-
-                    <br>
-
-                    <a href="./img/2023Street/str1.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2023Street/str1.jpg">
-                    </a>
-
-                    <a href="./img/2023Street/str3.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2023Street/str3.jpg">
-                    </a>
-                    <a href="./img/2023Street/str4.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2023Street/str4.jpg">
-                    </a>
-                    <a href="./img/2023Street/str5.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2023Street/str5.jpg">
-                    </a>
-                    <a href="./img/2023Street/str6.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2023Street/str6.jpg">
-                    </a>
-                    <a href="./img/2023Street/str7.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2023Street/str7.jpg">
-                    </a>
-                    <a href="./img/2023Street/str8.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2023Street/str8.jpg">
-                    </a>
-                    
-                    <br>
-
-                    <a href="./img/2023Rekin/hope1.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2023Rekin/hope1.jpg">
-                    </a>
-
-                    <a href="./img/2023Rekin/hope2023.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2023Rekin/hope2023.jpg">
-                    </a>
-
-                    <a href="./img/2023Rekin/hope2023-1.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2023Rekin/hope2023-1.jpg">
-                    </a>
-
-                    <a href="./img/2023Rekin/hope2023-2.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2023Rekin/hope2023-2.jpg">
-                    </a>
-
-                    <a href="./img/2023Rekin/hope2023-3.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2023Rekin/hope2023-3.jpg">
-                    </a>
-
-                    <a href="./img/2023Rekin/hope2023-4.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2023Rekin/hope2023-4.jpg">
-                    </a>
-
-                    <a href="./img/2023Rekin/hope2023-5.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2023Rekin/hope2023-5.jpg">
-                    </a>
-
-                    <br>
-
-                    <a href="./img/2023Rekin/ng2023-2.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2023Rekin/ng2023-2.jpg">
-                    </a>
-
-                    
-                    <a href="./img/2023Rekin/ng2023-5.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2023Rekin/ng2023-5.jpg">
-                    </a>
-                    
-                    <a href="./img/2023Rekin/NG2023.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2023Rekin/NG2023.jpg">
-                    </a>
-
-                    <a href="./img/2023Rekin/ng2023-3.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2023Rekin/ng2023-3.jpg">
-                    </a>
-
-                    <a href="./img/2023Rekin/ng2023-4.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2023Rekin/ng2023-4.jpg">
-                    </a>
-
-
-                  
-                   
+            <div class="places">
+                <div class="place-media-col">
+                    <div class="place-cover-frame">
+                        <img src="./img/2020-11.webp" alt="JCF 2020 Out of Love We Give outreach at Akuapem Tutu" class="plimage" loading="lazy" decoding="async">
+                    </div>
+                    <div class="place-media-footer">
+                        <span class="place-year-caption">2020 Archive &middot; Medical &amp; Holiday Drive</span>
+                        <button type="button" class="gallery" id="gallery2"><i class="bx bx-images" aria-hidden="true"></i> View 2020 Gallery</button>
+                    </div>
                 </div>
 
-        </div>
-   
+                <div class="right-place">
+                    <div class="rp-inner">
+                        <article class="event-entry">
+                            <p class="event-meta"><i class="bx bx-map" aria-hidden="true"></i> Akuapem Tutu &middot; December 27, 2020</p>
+                            <h3 class="location">&ldquo;Out of Love, We Give&rdquo; &mdash; Trinity Home</h3>
+                            <p class="loc-info">After pandemic restrictions paused gatherings for much of the year, JCF partnered with sponsors including JB Visuals, Klergi Studios, and COD Properties to host our Christmas outreach at Trinity Home in Akuapem Tutu, Eastern Region.</p>
+                            <p class="loc-info">We engaged Stand Out Care Medical Team to conduct free medical screenings and donated essential medications to the on-site nurse. Together with HopeKare Foundation, we delivered rice, gari, drinks, books, stationery, sanitary pads, and toiletries while sharing games and lasting memories.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
 
-   <div class="pictures6">
-
-            <div class="close6 bx bx-x" id="close"></div>
-
-                <div class="pics6-gallery">
-
-                    <a href="./img/2024ofakor/of11.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2024ofakor/of11.jpg">
-                    </a>
-
-                    <a href="./img/2024ofakor/of3.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2024ofakor/of3.jpg">
-                    </a>
-
-                    <br>
-
-                    <a href="./img/2024ofakor/of1.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2024ofakor/of2.jpg">
-                    </a>
-                    <a href="./img/2024ofakor/of2.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2024ofakor/of2.jpg">
-                    </a>
-                  
-                    <a href="./img/2024ofakor/of4.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2024ofakor/of4.jpg">
-                    </a>
-                    <a href="./img/2024ofakor/of5.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2024ofakor/of5.jpg">
-                    </a>
-                    <a href="./img/2024ofakor/of6.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2024ofakor/of6.jpg">
-                    </a>
-                   
-                    <a href="./img/2024ofakor/of9.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2024ofakor/of9.jpg">
-                    </a>
-
-<br>
-<br>
-<br>
-
-                    <a href="./img/2024ofakor/of8.jpg" data-lightbox="models" class="image" >
-                        <img src="./img/2024ofakor/of8.jpg">
-                    </a>
-                   
-
-                  
-                   
+            <div class="places">
+                <div class="place-media-col">
+                    <div class="place-cover-frame">
+                        <img src="./img/2021-16.webp" alt="JCF 2021 Spread the Love outreach in Begoro" class="plimage" loading="lazy" decoding="async">
+                    </div>
+                    <div class="place-media-footer">
+                        <span class="place-year-caption">2021 Archive &middot; Spread the Love</span>
+                        <button type="button" class="gallery" id="gallery3"><i class="bx bx-images" aria-hidden="true"></i> View 2021 Gallery</button>
+                    </div>
                 </div>
 
+                <div class="right-place">
+                    <div class="rp-inner">
+                        <article class="event-entry">
+                            <p class="event-meta"><i class="bx bx-map" aria-hidden="true"></i> Begoro, Eastern Ghana &middot; December 2021</p>
+                            <h3 class="location">&ldquo;Spread the Love&rdquo; &mdash; National Builder&rsquo;s Home</h3>
+                            <p class="loc-info">In December 2021, JCF visited National Builder&rsquo;s Home in Begoro for the inaugural edition of &ldquo;Spread the Love.&rdquo; Alongside a joyful Christmas celebration for the children, our team organized free health screenings and medical care for both the children and their caretakers.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+
+            <div class="places">
+                <div class="place-media-col">
+                    <div class="place-cover-frame">
+                        <img src="./img/vol.webp" alt="JCF 2022 Spread the Love 2.0 volunteers in Nuaso" class="plimage" loading="lazy" decoding="async">
+                    </div>
+                    <div class="place-media-footer">
+                        <span class="place-year-caption">2022 Archive &middot; LoveConnect &amp; Nuaso</span>
+                        <button type="button" class="gallery" id="gallery4"><i class="bx bx-images" aria-hidden="true"></i> View 2022 Gallery</button>
+                    </div>
+                </div>
+
+                <div class="right-place">
+                    <div class="rp-inner">
+                        <article class="event-entry">
+                            <p class="event-meta"><i class="bx bx-map" aria-hidden="true"></i> Year-Round &middot; 2022</p>
+                            <h3 class="location">Launching LoveConnect Community Drives</h3>
+                            <p class="loc-info">We began 2022 by launching LoveConnect, a JCF initiative enabling individuals celebrating birthdays and milestones to visit and donate to orphanages alongside our team—expanding year-round volunteerism and awareness across partner homes.</p>
+                        </article>
+
+                        <article class="event-entry">
+                            <p class="event-meta"><i class="bx bx-map" aria-hidden="true"></i> Nuaso, Eastern Region &middot; December 2022</p>
+                            <h3 class="location">&ldquo;Spread the Love 2.0&rdquo; &mdash; Nector Orphanage Home</h3>
+                            <p class="loc-info">Teaming up once again with HopeKare Foundation, we visited Nector Orphanage Home in Nuaso to provide health talks, medical screenings, first aid kits, foodstuff, stationery, clean water, and hygiene essentials—closing the day with shared meals and music.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+
+            <div class="places">
+                <div class="place-media-col">
+                    <div class="place-cover-frame">
+                        <img src="./img/2023Apo/apo-main.webp" alt="JCF 2023 community health screening in Akwamu Aboasa" class="plimage" loading="lazy" decoding="async">
+                    </div>
+                    <div class="place-media-footer">
+                        <span class="place-year-caption">2023 Archive &middot; 4 Outreach Initiatives</span>
+                        <button type="button" class="gallery" id="gallery5"><i class="bx bx-images" aria-hidden="true"></i> View 2023 Gallery</button>
+                    </div>
+                </div>
+
+                <div class="right-place">
+                    <div class="rp-inner">
+                        <article class="event-entry">
+                            <p class="event-meta"><i class="bx bx-map" aria-hidden="true"></i> Akwamu Aboasa &middot; Eastern Region</p>
+                            <h3 class="location">Rural Health Screening, NHIS Renewal &amp; Student Drive</h3>
+                            <p class="loc-info">Welcomed by the chief and elders of Akwamu Aboasa, our volunteers and medical officers began at 10am with a talk on mental health before screening elders, persons with disabilities, and children for malaria, tuberculosis, HIV, blood pressure, and blood glucose.</p>
+                            <p class="loc-info">On-site pharmacists dispensed medications, residents participated in a deworming exercise and NHIS health insurance renewals, school children received stationery packs, teens received hygiene kits, and local barbers offered free grooming alongside hot refreshments.</p>
+                        </article>
+
+                        <article class="event-entry">
+                            <p class="event-meta"><i class="bx bx-map" aria-hidden="true"></i> Accra &middot; 2023</p>
+                            <h3 class="location">The Street Feed Drive</h3>
+                            <p class="loc-info">Volunteers took to the streets of Accra to distribute hot meals, drinking water, and personal hygiene and sanitation packs directly to unhoused and underserved neighbors.</p>
+                        </article>
+
+                        <article class="event-entry">
+                            <p class="event-meta"><i class="bx bx-map" aria-hidden="true"></i> Dodowa &middot; December 30, 2023</p>
+                            <h3 class="location">&ldquo;Rekindling Hope&rdquo; &mdash; The Potter&rsquo;s Village</h3>
+                            <p class="loc-info">In collaboration with Hopekare &amp; Friends Foundation, we visited The Potter&rsquo;s Village in Dodowa to donate essential supplies and stationery, sharing a festive buffet and celebration with the children.</p>
+                        </article>
+
+                        <article class="event-entry">
+                            <p class="event-meta locng"><i class="bx bx-map" aria-hidden="true"></i> Lagos, Nigeria &middot; December 2023</p>
+                            <h3 class="location">Launch of JCF Nigeria Chapter</h3>
+                            <p class="loc-info">In December 2023, our international volunteer representative in Lagos launched JCF Nigeria—delivering &ldquo;Rekindling Hope&rdquo; relief supplies to Streams of Mercy and Love for Humanity Center as the first step toward a broader regional network.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+
+            <div class="places">
+                <div class="place-media-col">
+                    <div class="place-cover-frame">
+                        <img src="./img/2024ofakor/of10.webp" alt="JCF 2024 Happy Together outreach at Royal Seed Home in Ofakor" class="plimage" loading="lazy" decoding="async">
+                    </div>
+                    <div class="place-media-footer">
+                        <span class="place-year-caption">2024 Archive &middot; Ghana &amp; Nigeria</span>
+                        <button type="button" class="gallery" id="gallery6"><i class="bx bx-images" aria-hidden="true"></i> View 2024 Gallery</button>
+                    </div>
+                </div>
+
+                <div class="right-place">
+                    <div class="rp-inner">
+                        <article class="event-entry">
+                            <p class="event-meta"><i class="bx bx-map" aria-hidden="true"></i> Ofakor, Kasoa &middot; December 28, 2024</p>
+                            <h3 class="location">&ldquo;Happy Together&rdquo; &mdash; Royal Seed Orphanage Home</h3>
+                            <p class="loc-info">JCF visited Royal Seed Home on the outskirts of Kasoa to spend Christmas with the children—playing games, dancing, sharing meals, and donating food provisions, stationery, and hygiene supplies alongside our donors and volunteers.</p>
+                        </article>
+
+                        <article class="event-entry">
+                            <p class="event-meta locng"><i class="bx bx-map" aria-hidden="true"></i> Lagos, Nigeria &middot; December 2024</p>
+                            <h3 class="location">Children&rsquo;s Hospital Relief &amp; Staff Appreciation</h3>
+                            <p class="loc-info">Simultaneously, our Nigerian chapter visited a children&rsquo;s hospital in Lagos to deliver relief items to young patients and share appreciation gifts with the medical staff caring for them daily.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+            </div>
         </div>
-   
-<!----Picture pop-outs section ends------>
+    </section>
 
-<div id="galleries">
-
-
-    <div class="gall-container reveal">
-        
-       <img src="./img/doneve4.jpg" alt="">
-       <img src="./img/donev1.jpg" alt="">
-       <img src="./img/donaeve1.jpg" alt="">
-       <img src="./img/lara1.jpg" alt="">
-       <img src="./img/g1.jpg" alt="">
-       <img src="./img/g2.jpg" alt="">
-       <img src="./img/2023Apo/apo1.jpg" alt="">
-       <img src="./img/2020-8.jpg" alt="">
-       <img src="./img/2021-12.jpg" alt="">
-       <img src="./img/doneve3.jpg" alt="">
-       
+    <div class="pictures1" role="dialog" aria-modal="true" aria-label="2019 Outreach Gallery">
+        <div class="gallery-modal-bar">
+            <div class="gallery-modal-bar-inner">
+                <h3 class="gallery-modal-title">2019 Outreach Gallery (16 Photos)</h3>
+                <button type="button" class="close1" aria-label="Close 2019 Outreach Gallery">
+                    <i class="bx bx-x" aria-hidden="true"></i> Close
+                </button>
+            </div>
+        </div>
+        <div class="pics1-gallery">
+                <a href="./img/2019-1.webp" data-lightbox="models-1" class="image">
+                    <img src="./img/2019-1.webp" alt="JCF 2019 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2019-2.webp" data-lightbox="models-1" class="image">
+                    <img src="./img/2019-2.webp" alt="JCF 2019 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2019-33.webp" data-lightbox="models-1" class="image">
+                    <img src="./img/2019-33.webp" alt="JCF 2019 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2019-4.webp" data-lightbox="models-1" class="image">
+                    <img src="./img/2019-4.webp" alt="JCF 2019 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2019-5.webp" data-lightbox="models-1" class="image">
+                    <img src="./img/2019-5.webp" alt="JCF 2019 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2019-10.webp" data-lightbox="models-1" class="image">
+                    <img src="./img/2019-10.webp" alt="JCF 2019 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2019-6.webp" data-lightbox="models-1" class="image">
+                    <img src="./img/2019-6.webp" alt="JCF 2019 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2019dec1.webp" data-lightbox="models-1" class="image">
+                    <img src="./img/2019dec1.webp" alt="JCF 2019 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2019dec2.webp" data-lightbox="models-1" class="image">
+                    <img src="./img/2019dec2.webp" alt="JCF 2019 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2019dec3.webp" data-lightbox="models-1" class="image">
+                    <img src="./img/2019dec3.webp" alt="JCF 2019 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2019-8.webp" data-lightbox="models-1" class="image">
+                    <img src="./img/2019-8.webp" alt="JCF 2019 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2019-9.webp" data-lightbox="models-1" class="image">
+                    <img src="./img/2019-9.webp" alt="JCF 2019 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2019-7.webp" data-lightbox="models-1" class="image">
+                    <img src="./img/2019-7.webp" alt="JCF 2019 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2019may1.webp" data-lightbox="models-1" class="image">
+                    <img src="./img/2019may1.webp" alt="JCF 2019 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2019may2.webp" data-lightbox="models-1" class="image">
+                    <img src="./img/2019may2.webp" alt="JCF 2019 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2019may3.webp" data-lightbox="models-1" class="image">
+                    <img src="./img/2019may3.webp" alt="JCF 2019 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+        </div>
     </div>
 
-</div>
+    <div class="pictures2" role="dialog" aria-modal="true" aria-label="2020 Outreach Gallery">
+        <div class="gallery-modal-bar">
+            <div class="gallery-modal-bar-inner">
+                <h3 class="gallery-modal-title">2020 Outreach Gallery (22 Photos)</h3>
+                <button type="button" class="close2" aria-label="Close 2020 Outreach Gallery">
+                    <i class="bx bx-x" aria-hidden="true"></i> Close
+                </button>
+            </div>
+        </div>
+        <div class="pics2-gallery">
+                <a href="./img/2020-1.webp" data-lightbox="models-2" class="image">
+                    <img src="./img/2020-1.webp" alt="JCF 2020 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2020-4.webp" data-lightbox="models-2" class="image">
+                    <img src="./img/2020-4.webp" alt="JCF 2020 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2020-5.webp" data-lightbox="models-2" class="image">
+                    <img src="./img/2020-5.webp" alt="JCF 2020 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2020-6.webp" data-lightbox="models-2" class="image">
+                    <img src="./img/2020-6.webp" alt="JCF 2020 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2020-7.webp" data-lightbox="models-2" class="image">
+                    <img src="./img/2020-7.webp" alt="JCF 2020 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2020-8.webp" data-lightbox="models-2" class="image">
+                    <img src="./img/2020-8.webp" alt="JCF 2020 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2020-9.webp" data-lightbox="models-2" class="image">
+                    <img src="./img/2020-9.webp" alt="JCF 2020 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2020-10.webp" data-lightbox="models-2" class="image">
+                    <img src="./img/2020-10.webp" alt="JCF 2020 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2020-11.webp" data-lightbox="models-2" class="image">
+                    <img src="./img/2020-11.webp" alt="JCF 2020 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2020-12.webp" data-lightbox="models-2" class="image">
+                    <img src="./img/2020-12.webp" alt="JCF 2020 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2020-13.webp" data-lightbox="models-2" class="image">
+                    <img src="./img/2020-13.webp" alt="JCF 2020 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2020-14.webp" data-lightbox="models-2" class="image">
+                    <img src="./img/2020-14.webp" alt="JCF 2020 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2020-15.webp" data-lightbox="models-2" class="image">
+                    <img src="./img/2020-15.webp" alt="JCF 2020 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2020-16.webp" data-lightbox="models-2" class="image">
+                    <img src="./img/2020-16.webp" alt="JCF 2020 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2020-17.webp" data-lightbox="models-2" class="image">
+                    <img src="./img/2020-17.webp" alt="JCF 2020 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/g3.webp" data-lightbox="models-2" class="image">
+                    <img src="./img/g3.webp" alt="JCF 2020 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/g4.webp" data-lightbox="models-2" class="image">
+                    <img src="./img/g4.webp" alt="JCF 2020 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2020-18.webp" data-lightbox="models-2" class="image">
+                    <img src="./img/2020-18.webp" alt="JCF 2020 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2020-20.webp" data-lightbox="models-2" class="image">
+                    <img src="./img/2020-20.webp" alt="JCF 2020 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2020-21.webp" data-lightbox="models-2" class="image">
+                    <img src="./img/2020-21.webp" alt="JCF 2020 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2020-2.webp" data-lightbox="models-2" class="image">
+                    <img src="./img/2020-2.webp" alt="JCF 2020 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2020-3.webp" data-lightbox="models-2" class="image">
+                    <img src="./img/2020-3.webp" alt="JCF 2020 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+        </div>
+    </div>
 
-<br>
-<br>
+    <div class="pictures3" role="dialog" aria-modal="true" aria-label="2021 Outreach Gallery">
+        <div class="gallery-modal-bar">
+            <div class="gallery-modal-bar-inner">
+                <h3 class="gallery-modal-title">2021 Outreach Gallery (20 Photos)</h3>
+                <button type="button" class="close3" aria-label="Close 2021 Outreach Gallery">
+                    <i class="bx bx-x" aria-hidden="true"></i> Close
+                </button>
+            </div>
+        </div>
+        <div class="pics3-gallery">
+                <a href="./img/2021-1.webp" data-lightbox="models-3" class="image">
+                    <img src="./img/2021-1.webp" alt="JCF 2021 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2021-2.webp" data-lightbox="models-3" class="image">
+                    <img src="./img/2021-2.webp" alt="JCF 2021 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2021-3.webp" data-lightbox="models-3" class="image">
+                    <img src="./img/2021-3.webp" alt="JCF 2021 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2021-4.webp" data-lightbox="models-3" class="image">
+                    <img src="./img/2021-4.webp" alt="JCF 2021 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2021-5.webp" data-lightbox="models-3" class="image">
+                    <img src="./img/2021-5.webp" alt="JCF 2021 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2021-6.webp" data-lightbox="models-3" class="image">
+                    <img src="./img/2021-6.webp" alt="JCF 2021 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2021-7.webp" data-lightbox="models-3" class="image">
+                    <img src="./img/2021-7.webp" alt="JCF 2021 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2021-8.webp" data-lightbox="models-3" class="image">
+                    <img src="./img/2021-8.webp" alt="JCF 2021 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2021-9.webp" data-lightbox="models-3" class="image">
+                    <img src="./img/2021-9.webp" alt="JCF 2021 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2021-10.webp" data-lightbox="models-3" class="image">
+                    <img src="./img/2021-10.webp" alt="JCF 2021 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2021-11.webp" data-lightbox="models-3" class="image">
+                    <img src="./img/2021-11.webp" alt="JCF 2021 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2021-12.webp" data-lightbox="models-3" class="image">
+                    <img src="./img/2021-12.webp" alt="JCF 2021 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2021-13.webp" data-lightbox="models-3" class="image">
+                    <img src="./img/2021-13.webp" alt="JCF 2021 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2021-14.webp" data-lightbox="models-3" class="image">
+                    <img src="./img/2021-14.webp" alt="JCF 2021 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2021-15.webp" data-lightbox="models-3" class="image">
+                    <img src="./img/2021-15.webp" alt="JCF 2021 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2021-16.webp" data-lightbox="models-3" class="image">
+                    <img src="./img/2021-16.webp" alt="JCF 2021 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2021-17.webp" data-lightbox="models-3" class="image">
+                    <img src="./img/2021-17.webp" alt="JCF 2021 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2021-18.webp" data-lightbox="models-3" class="image">
+                    <img src="./img/2021-18.webp" alt="JCF 2021 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2021-19.webp" data-lightbox="models-3" class="image">
+                    <img src="./img/2021-19.webp" alt="JCF 2021 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2021-20.webp" data-lightbox="models-3" class="image">
+                    <img src="./img/2021-20.webp" alt="JCF 2021 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+        </div>
+    </div>
+
+    <div class="pictures4" role="dialog" aria-modal="true" aria-label="2022 Outreach Gallery">
+        <div class="gallery-modal-bar">
+            <div class="gallery-modal-bar-inner">
+                <h3 class="gallery-modal-title">2022 Outreach Gallery (17 Photos)</h3>
+                <button type="button" class="close4" aria-label="Close 2022 Outreach Gallery">
+                    <i class="bx bx-x" aria-hidden="true"></i> Close
+                </button>
+            </div>
+        </div>
+        <div class="pics4-gallery">
+                <a href="./img/2022-1.webp" data-lightbox="models-4" class="image">
+                    <img src="./img/2022-1.webp" alt="JCF 2022 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2022-2.webp" data-lightbox="models-4" class="image">
+                    <img src="./img/2022-2.webp" alt="JCF 2022 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2022-3.webp" data-lightbox="models-4" class="image">
+                    <img src="./img/2022-3.webp" alt="JCF 2022 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2022-4.webp" data-lightbox="models-4" class="image">
+                    <img src="./img/2022-4.webp" alt="JCF 2022 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2022-5.webp" data-lightbox="models-4" class="image">
+                    <img src="./img/2022-5.webp" alt="JCF 2022 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2022-6.webp" data-lightbox="models-4" class="image">
+                    <img src="./img/2022-6.webp" alt="JCF 2022 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2022-7.webp" data-lightbox="models-4" class="image">
+                    <img src="./img/2022-7.webp" alt="JCF 2022 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2022-8.webp" data-lightbox="models-4" class="image">
+                    <img src="./img/2022-8.webp" alt="JCF 2022 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2022-9.webp" data-lightbox="models-4" class="image">
+                    <img src="./img/2022-9.webp" alt="JCF 2022 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2022-10.webp" data-lightbox="models-4" class="image">
+                    <img src="./img/2022-10.webp" alt="JCF 2022 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2022-11.webp" data-lightbox="models-4" class="image">
+                    <img src="./img/2022-11.webp" alt="JCF 2022 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2022-12.webp" data-lightbox="models-4" class="image">
+                    <img src="./img/2022-12.webp" alt="JCF 2022 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2022-13.webp" data-lightbox="models-4" class="image">
+                    <img src="./img/2022-13.webp" alt="JCF 2022 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/lara1.webp" data-lightbox="models-4" class="image">
+                    <img src="./img/lara1.webp" alt="JCF 2022 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/lara3.webp" data-lightbox="models-4" class="image">
+                    <img src="./img/lara3.webp" alt="JCF 2022 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2022-14.webp" data-lightbox="models-4" class="image">
+                    <img src="./img/2022-14.webp" alt="JCF 2022 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2022-15.webp" data-lightbox="models-4" class="image">
+                    <img src="./img/2022-15.webp" alt="JCF 2022 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+        </div>
+    </div>
+
+    <div class="pictures5" role="dialog" aria-modal="true" aria-label="2023 Outreach Gallery">
+        <div class="gallery-modal-bar">
+            <div class="gallery-modal-bar-inner">
+                <h3 class="gallery-modal-title">2023 Outreach Gallery (31 Photos)</h3>
+                <button type="button" class="close5" aria-label="Close 2023 Outreach Gallery">
+                    <i class="bx bx-x" aria-hidden="true"></i> Close
+                </button>
+            </div>
+        </div>
+        <div class="pics5-gallery">
+                <a href="./img/upce1.webp" data-lightbox="models-5" class="image">
+                    <img src="./img/upce1.webp" alt="JCF 2023 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/apomuju.webp" data-lightbox="models-5" class="image">
+                    <img src="./img/apomuju.webp" alt="JCF 2023 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2023Apo/apo1.webp" data-lightbox="models-5" class="image">
+                    <img src="./img/2023Apo/apo1.webp" alt="JCF 2023 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2023Apo/apo2.webp" data-lightbox="models-5" class="image">
+                    <img src="./img/2023Apo/apo2.webp" alt="JCF 2023 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2023Apo/apo4.webp" data-lightbox="models-5" class="image">
+                    <img src="./img/2023Apo/apo4.webp" alt="JCF 2023 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2023Apo/apo3.webp" data-lightbox="models-5" class="image">
+                    <img src="./img/2023Apo/apo3.webp" alt="JCF 2023 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2023Apo/apo5.webp" data-lightbox="models-5" class="image">
+                    <img src="./img/2023Apo/apo5.webp" alt="JCF 2023 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2023Apo/apo6.webp" data-lightbox="models-5" class="image">
+                    <img src="./img/2023Apo/apo6.webp" alt="JCF 2023 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2023Apo/apo7.webp" data-lightbox="models-5" class="image">
+                    <img src="./img/2023Apo/apo7.webp" alt="JCF 2023 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2023Apo/apo8.webp" data-lightbox="models-5" class="image">
+                    <img src="./img/2023Apo/apo8.webp" alt="JCF 2023 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2023Street/street_drive.webp" data-lightbox="models-5" class="image">
+                    <img src="./img/2023Street/street_drive.webp" alt="JCF 2023 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2023Street/str2.webp" data-lightbox="models-5" class="image">
+                    <img src="./img/2023Street/str2.webp" alt="JCF 2023 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2023Street/str1.webp" data-lightbox="models-5" class="image">
+                    <img src="./img/2023Street/str1.webp" alt="JCF 2023 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2023Street/str3.webp" data-lightbox="models-5" class="image">
+                    <img src="./img/2023Street/str3.webp" alt="JCF 2023 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2023Street/str4.webp" data-lightbox="models-5" class="image">
+                    <img src="./img/2023Street/str4.webp" alt="JCF 2023 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2023Street/str5.webp" data-lightbox="models-5" class="image">
+                    <img src="./img/2023Street/str5.webp" alt="JCF 2023 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2023Street/str6.webp" data-lightbox="models-5" class="image">
+                    <img src="./img/2023Street/str6.webp" alt="JCF 2023 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2023Street/str7.webp" data-lightbox="models-5" class="image">
+                    <img src="./img/2023Street/str7.webp" alt="JCF 2023 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2023Street/str8.webp" data-lightbox="models-5" class="image">
+                    <img src="./img/2023Street/str8.webp" alt="JCF 2023 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2023Rekin/hope1.webp" data-lightbox="models-5" class="image">
+                    <img src="./img/2023Rekin/hope1.webp" alt="JCF 2023 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2023Rekin/hope2023.webp" data-lightbox="models-5" class="image">
+                    <img src="./img/2023Rekin/hope2023.webp" alt="JCF 2023 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2023Rekin/hope2023-1.webp" data-lightbox="models-5" class="image">
+                    <img src="./img/2023Rekin/hope2023-1.webp" alt="JCF 2023 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2023Rekin/hope2023-2.webp" data-lightbox="models-5" class="image">
+                    <img src="./img/2023Rekin/hope2023-2.webp" alt="JCF 2023 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2023Rekin/hope2023-3.webp" data-lightbox="models-5" class="image">
+                    <img src="./img/2023Rekin/hope2023-3.webp" alt="JCF 2023 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2023Rekin/hope2023-4.webp" data-lightbox="models-5" class="image">
+                    <img src="./img/2023Rekin/hope2023-4.webp" alt="JCF 2023 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2023Rekin/hope2023-5.webp" data-lightbox="models-5" class="image">
+                    <img src="./img/2023Rekin/hope2023-5.webp" alt="JCF 2023 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2023Rekin/ng2023-2.webp" data-lightbox="models-5" class="image">
+                    <img src="./img/2023Rekin/ng2023-2.webp" alt="JCF 2023 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2023Rekin/ng2023-5.webp" data-lightbox="models-5" class="image">
+                    <img src="./img/2023Rekin/ng2023-5.webp" alt="JCF 2023 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2023Rekin/NG2023.webp" data-lightbox="models-5" class="image">
+                    <img src="./img/2023Rekin/NG2023.webp" alt="JCF 2023 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2023Rekin/ng2023-3.webp" data-lightbox="models-5" class="image">
+                    <img src="./img/2023Rekin/ng2023-3.webp" alt="JCF 2023 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2023Rekin/ng2023-4.webp" data-lightbox="models-5" class="image">
+                    <img src="./img/2023Rekin/ng2023-4.webp" alt="JCF 2023 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+        </div>
+    </div>
+
+    <div class="pictures6" role="dialog" aria-modal="true" aria-label="2024 Outreach Gallery">
+        <div class="gallery-modal-bar">
+            <div class="gallery-modal-bar-inner">
+                <h3 class="gallery-modal-title">2024 Outreach Gallery (9 Photos)</h3>
+                <button type="button" class="close6" aria-label="Close 2024 Outreach Gallery">
+                    <i class="bx bx-x" aria-hidden="true"></i> Close
+                </button>
+            </div>
+        </div>
+        <div class="pics6-gallery">
+                <a href="./img/2024ofakor/of11.webp" data-lightbox="models-6" class="image">
+                    <img src="./img/2024ofakor/of11.webp" alt="JCF 2024 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2024ofakor/of3.webp" data-lightbox="models-6" class="image">
+                    <img src="./img/2024ofakor/of3.webp" alt="JCF 2024 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2024ofakor/of1.webp" data-lightbox="models-6" class="image">
+                    <img src="./img/2024ofakor/of1.webp" alt="JCF 2024 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2024ofakor/of2.webp" data-lightbox="models-6" class="image">
+                    <img src="./img/2024ofakor/of2.webp" alt="JCF 2024 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2024ofakor/of4.webp" data-lightbox="models-6" class="image">
+                    <img src="./img/2024ofakor/of4.webp" alt="JCF 2024 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2024ofakor/of5.webp" data-lightbox="models-6" class="image">
+                    <img src="./img/2024ofakor/of5.webp" alt="JCF 2024 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2024ofakor/of6.webp" data-lightbox="models-6" class="image">
+                    <img src="./img/2024ofakor/of6.webp" alt="JCF 2024 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2024ofakor/of9.webp" data-lightbox="models-6" class="image">
+                    <img src="./img/2024ofakor/of9.webp" alt="JCF 2024 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+                <a href="./img/2024ofakor/of8.webp" data-lightbox="models-6" class="image">
+                    <img src="./img/2024ofakor/of8.webp" alt="JCF 2024 Outreach Gallery photo" loading="lazy" decoding="async">
+                </a>
+        </div>
+    </div>
+
+    <section id="galleries">
+        <div class="section-container">
+            <div class="gall-header">
+                <div>
+                    <p class="section-kicker">06 <span aria-hidden="true">&middot;</span> Field Moments</p>
+                    <h2>Snapshots Across Ghana &amp; Nigeria</h2>
+                </div>
+                <p>Moments of joy, health screenings, and shared meals from our partner homes and street drives.</p>
+            </div>
+
+            <div class="gall-container reveal">
+                <a href="./img/doneve4.webp" data-lightbox="highlights" class="gall-card"><img src="./img/doneve4.webp" alt="Children smiling during JCF outreach" loading="lazy" decoding="async"></a>
+                <a href="./img/donev1.webp" data-lightbox="highlights" class="gall-card"><img src="./img/donev1.webp" alt="Donated supplies arranged for distribution" loading="lazy" decoding="async"></a>
+                <a href="./img/donaeve1.webp" data-lightbox="highlights" class="gall-card"><img src="./img/donaeve1.webp" alt="Volunteers serving meals at outreach" loading="lazy" decoding="async"></a>
+                <a href="./img/lara1.webp" data-lightbox="highlights" class="gall-card"><img src="./img/lara1.webp" alt="Community gathering with JCF team" loading="lazy" decoding="async"></a>
+                <a href="./img/g1.webp" data-lightbox="highlights" class="gall-card"><img src="./img/g1.webp" alt="Outreach celebration with children" loading="lazy" decoding="async"></a>
+                <a href="./img/g2.webp" data-lightbox="highlights" class="gall-card"><img src="./img/g2.webp" alt="Group moment at partner orphanage" loading="lazy" decoding="async"></a>
+                <a href="./img/2023Apo/apo1.webp" data-lightbox="highlights" class="gall-card"><img src="./img/2023Apo/apo1.webp" alt="Akwamu Aboasa health screening outreach" loading="lazy" decoding="async"></a>
+                <a href="./img/2020-8.webp" data-lightbox="highlights" class="gall-card"><img src="./img/2020-8.webp" alt="Christmas outreach at Trinity Home" loading="lazy" decoding="async"></a>
+                <a href="./img/2021-12.webp" data-lightbox="highlights" class="gall-card"><img src="./img/2021-12.webp" alt="Spread the Love Begoro volunteers" loading="lazy" decoding="async"></a>
+                <a href="./img/doneve3.webp" data-lightbox="highlights" class="gall-card"><img src="./img/doneve3.webp" alt="Children receiving gift packs" loading="lazy" decoding="async"></a>
+            </div>
+        </div>
+    </section>
 
 <footer class="footer" id="contact">
+    <div class="section-container">
+        <div class="footer-grid">
+            <div class="fo-left">
+                <div class="fo-brand">
+                    <img src="./img/favicon1.webp" alt="Jireh Charity Foundation crest" loading="lazy" decoding="async">
+                    <div>
+                        <p class="fo-brand-title">Jireh Charity Foundation</p>
+                        <p class="fo-brand-meta">Est. 2018 &middot; JCFoundation LBG</p>
+                    </div>
+                </div>
 
-   <div class="fo-left">
-        <img src="./img/favicon1.png" alt="">
+                <p class="fo-mission">
+                    Founded in 2018 to bring educational support, clean drinking water, nutrition, and medical outreach to underprivileged children and families across Ghana and Nigeria.
+                </p>
 
-        <p>
-            Jireh Charity Foundation was founded in 2018 and carries a mission to provide assistance of all kinds and
-            health care to underprivileged children in Ghana.
-        </p>
-   </div>
+                <div class="fo-socs" aria-label="JCF social and email links">
+                    <a href="https://web.facebook.com/profile.php?id=100069361990536" target="_blank" rel="noopener noreferrer" aria-label="JCF on Facebook"><i class="bx bxl-facebook-circle" aria-hidden="true"></i></a>
+                    <a href="https://www.instagram.com/jc_foundation_/" target="_blank" rel="noopener noreferrer" aria-label="JCF on Instagram"><i class="bx bxl-instagram" aria-hidden="true"></i></a>
+                    <a href="https://twitter.com/jc_foundation_" target="_blank" rel="noopener noreferrer" aria-label="JCF on X"><i class="bx bxl-twitter" aria-hidden="true"></i></a>
+                    <a href="mailto:Jcfoundation16@gmail.com" aria-label="Email Jireh Charity Foundation"><i class="bx bxl-gmail" aria-hidden="true"></i></a>
+                </div>
+                <a class="fo-email-link" href="mailto:Jcfoundation16@gmail.com">Jcfoundation16@gmail.com</a>
+            </div>
 
-   <div class="fo-right">
+            <div class="fo-nav-col">
+                <div class="fo-nav-group">
+                    <h2>Explore</h2>
+                    <ul class="fo-links">
+                        <li><a href="#about">About &amp; Mission</a></li>
+                        <li><a href="#team">Our Team</a></li>
+                        <li><a href="#donate-causes">Ways to Give</a></li>
+                        <li><a href="#story">Our Story</a></li>
+                        <li><a href="#mega-place">Charity Events</a></li>
+                        <li><a href="#galleries">Field Moments</a></li>
+                    </ul>
+                </div>
 
-        <div class="fo-top">
-            <h1>Connect with JCF</h1>
+                <div class="fo-don-info">
+                    <h2>Inquiries &amp; Sponsorship</h2>
+                    <p class="fo-phones">
+                        <a href="tel:+233243534597"><i class="bx bx-phone" aria-hidden="true"></i> 0243534597</a>
+                        <span aria-hidden="true">&middot;</span>
+                        <a href="tel:+233556535925">0556535925</a>
+                    </p>
+                </div>
+            </div>
 
-            <div class="fo-socs">
-                <a href="https://web.facebook.com/profile.php?id=100069361990536"><i class='bx bxl-facebook-circle' ></i></a>
-                <a href="https://www.instagram.com/jc_foundation_/"><i class='bx bxl-instagram'></i></a>
-                <a href="https://twitter.com/jc_foundation_"><i class='bx bxl-twitter' ></i></a>
-                <a href="mailto:Jcfoundation16@gmail.com"><i class='bx bxl-gmail' ></i></i></a>
+            <div class="fo-don">
+                <p class="fo-don-kicker">Direct Support</p>
+                <h2>Donate via Mobile Money</h2>
+
+                <dl class="fo-momo-list">
+                    <div class="fo-momo-row">
+                        <dt>MoMo Number</dt>
+                        <dd class="fo-momo-val">
+                            <span>0530442951</span>
+                            <button type="button" class="fo-copy-btn" id="footer-copy-momo-btn">Copy</button>
+                        </dd>
+                    </div>
+                    <div class="fo-momo-row">
+                        <dt>Recipient</dt>
+                        <dd>JCFoundation LBG</dd>
+                    </div>
+                    <div class="fo-momo-row">
+                        <dt>Reference</dt>
+                        <dd>JCF</dd>
+                    </div>
+                </dl>
+
+                <p class="fo-don-note">Every contribution supports school materials, warm meals, clean water, and community health screenings.</p>
             </div>
         </div>
 
-        <div class="fo-don">
-                <h1>Donate Via Momo</h1>
-                <p>Number <i class='bx bx-phone'></i>: 0530442951</p>
-                <p>Recepient <i class='bx bx-user' ></i>: JCFoundation LBG</p>
-                <p>Reference <i class='bx bx-chevron-right'></i>: JCF</p>
-
-                <div class="fo-don-info">
-                    <h1>For more information or sponsorship please contact</h1>
-                    <p><i class='bx bx-phone'></i>: 0243534597 / 0556535925</p>
-                </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Jireh Charity Foundation (JCFoundation LBG). All rights reserved.</p>
+            <p>Accra &amp; Eastern Region, Ghana &middot; Lagos, Nigeria</p>
         </div>
-
-   </div>
-
+    </div>
 </footer>
 
 
-<div class="banner"></div>
-
-<div id="stats">
-
-    <div class="stats-container">
-
-        <div class="stats-box">
-
-            <h1>1.2<span>M</span></h1>
-
-            <p>Bottles Produced </p>
-
-        </div>
-        <div class="stats-box">
-
-            <h1>10<span>K</span></h1>
-
-            <p>Bottles Sold</p>
-
-        </div>
-        <div class="stats-box">
-
-            <h1>5<span>M</span></h1>
-
-            <p>Amazing Customers</p>
-
-        </div>
-        <div class="stats-box">
-
-            <h1>1<span>00</span></h1>
-
-            <p>Awards Won</p>
-
-        </div>
-        
-
-
-    </div>
-
-
- </div>
 
 
 
-
-
-    <script src="./js/lightbox-plus-jquery.js"></script>
+    <script src="./js/lightbox-plus-jquery.js" defer></script>
     
-    <script src="js/gsap.min.js"></script>
-    <script src="./js/script.js"></script>
+    <script src="js/gsap.min.js" defer></script>
+    <script src="./js/script.js" defer></script>
 
 </body>
 </html>
