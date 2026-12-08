@@ -224,3 +224,9 @@ attachMomoCopyHandler(
   document.getElementById("footer-copy-momo-btn"),
   "Copy"
 );
+
+
+const copyrightYearEl = document.getElementById("copyright-year");
+if (copyrightYearEl) {
+  copyrightYearEl.textContent = String(new Date().getFullYear());
+}
