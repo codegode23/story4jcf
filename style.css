@@ -1207,13 +1207,14 @@ section {
     }
 }
 
-/* Gallery Pop-out Modals (1..6) */
+/* Gallery Pop-out Modals (1..7) */
 .pictures1,
 .pictures2,
 .pictures3,
 .pictures4,
 .pictures5,
-.pictures6 {
+.pictures6,
+.pictures7 {
     display: none;
 }
 
@@ -1222,7 +1223,8 @@ section {
 .pictures3.active,
 .pictures4.active,
 .pictures5.active,
-.pictures6.active {
+.pictures6.active,
+.pictures7.active {
     display: block;
     position: fixed;
     inset: 0;
@@ -1274,7 +1276,8 @@ section {
 .pictures3 .close3,
 .pictures4 .close4,
 .pictures5 .close5,
-.pictures6 .close6 {
+.pictures6 .close6,
+.pictures7 .close7 {
     appearance: none;
     -webkit-appearance: none;
     display: inline-flex;
@@ -1298,7 +1301,8 @@ section {
 .pictures3 .close3:hover,
 .pictures4 .close4:hover,
 .pictures5 .close5:hover,
-.pictures6 .close6:hover {
+.pictures6 .close6:hover,
+.pictures7 .close7:hover {
     background: var(--primary-color);
     border-color: var(--primary-color);
     color: #FFFFFF;
@@ -1309,7 +1313,8 @@ section {
 .pictures3 .pics3-gallery,
 .pictures4 .pics4-gallery,
 .pictures5 .pics5-gallery,
-.pictures6 .pics6-gallery {
+.pictures6 .pics6-gallery,
+.pictures7 .pics7-gallery {
     max-width: 1200px;
     margin: 0 auto;
     padding: 2rem 24px 4rem;
@@ -1323,7 +1328,8 @@ section {
 .pictures3 .image,
 .pictures4 .image,
 .pictures5 .image,
-.pictures6 .image {
+.pictures6 .image,
+.pictures7 .image {
     display: block;
     overflow: hidden;
     border-radius: 8px;
@@ -1337,7 +1343,8 @@ section {
 .pictures3 .image img,
 .pictures4 .image img,
 .pictures5 .image img,
-.pictures6 .image img {
+.pictures6 .image img,
+.pictures7 .image img {
     display: block;
     width: 100%;
     aspect-ratio: 4 / 3;
@@ -1350,7 +1357,8 @@ section {
 .pictures3 .image:hover img,
 .pictures4 .image:hover img,
 .pictures5 .image:hover img,
-.pictures6 .image:hover img {
+.pictures6 .image:hover img,
+.pictures7 .image:hover img {
     transform: scale(1.03);
 }
 
@@ -1360,7 +1368,8 @@ section {
     .pictures3 .pics3-gallery,
     .pictures4 .pics4-gallery,
     .pictures5 .pics5-gallery,
-    .pictures6 .pics6-gallery {
+    .pictures6 .pics6-gallery,
+    .pictures7 .pics7-gallery {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         padding: 1.5rem 16px 3rem;
         gap: 12px;
@@ -1373,7 +1382,8 @@ section {
     .pictures3 .pics3-gallery,
     .pictures4 .pics4-gallery,
     .pictures5 .pics5-gallery,
-    .pictures6 .pics6-gallery {
+    .pictures6 .pics6-gallery,
+    .pictures7 .pics7-gallery {
         grid-template-columns: 1fr;
     }
 }

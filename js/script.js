@@ -61,7 +61,7 @@ if (menu && navbar) {
   });
 }
 
-// Gallery popups (1..6)
+// Gallery popups (1..7)
 const galleryModals = [];
 
 function closeAllGalleryModals() {
@@ -69,7 +69,7 @@ function closeAllGalleryModals() {
   document.body.style.overflow = "";
 }
 
-for (let i = 1; i <= 6; i++) {
+for (let i = 1; i <= 7; i++) {
   const trigger = document.querySelector(`#gallery${i}`);
   const modal = document.querySelector(`.pictures${i}`);
   const closeBtn = document.querySelector(`.close${i}`);
@@ -225,7 +225,7 @@ attachMomoCopyHandler(
   "Copy"
 );
 
-
+// Keep footer copyright year up to date
 const copyrightYearEl = document.getElementById("copyright-year");
 if (copyrightYearEl) {
   copyrightYearEl.textContent = String(new Date().getFullYear());
